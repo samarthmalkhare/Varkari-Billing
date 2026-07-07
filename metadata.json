@@ -1,0 +1,6 @@
+{
+  "name": "Varkari Idli House",
+  "description": "A neat, clean billing and real-time order tracking dashboard for an idli shop. Features 16-18 menu items with customizable options, a demo payment gateway, and an owner's management board.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
